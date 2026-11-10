@@ -1,0 +1,12 @@
+# Evaluation, C++ bindings build, reference models and tests.
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.14.0
+pystoi==0.4.1
+pybind11==3.1.0
+pytest==9.2.0
+matplotlib==3.11.2
+onnx==1.23.2
+onnxruntime==1.31.1
+pyroomacoustics==0.10.1
+DeepFilterLib==0.5.6

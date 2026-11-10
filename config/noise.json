@@ -1,0 +1,10 @@
+{
+  "valentini_train_noises": ["ssn", "babble", "car", "metro", "restaurant", "cafeteria", "station", "meeting", "kitchen", "traffic"],
+  "valentini_test_noises": ["living", "office", "bus", "cafe", "psquare"],
+  "demand_environment_of_valentini_noise": {
+    "car": "TCAR", "metro": "TMETRO", "restaurant": "PRESTO", "cafeteria": "PCAFETER", "station": "PSTATION",
+    "meeting": "OMEETING", "kitchen": "DKITCHEN", "traffic": "STRAFFIC",
+    "living": "DLIVING", "office": "OOFFICE", "bus": "TBUS", "cafe": "SCAFE", "psquare": "SPSQUARE"
+  },
+  "sweep_candidate_environments": ["DLIVING", "DWASHING", "NFIELD", "NPARK", "NRIVER", "OHALLWAY", "OOFFICE", "SPSQUARE", "TBUS"]
+}

@@ -1,0 +1,63 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    env:
+      ORT_VERSION: "1.31.1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Python packages
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Install build tools
+        run: sudo apt-get update && sudo apt-get install -y ninja-build
+
+      - name: Fetch ONNX Runtime (C++ headers and library, official NuGet package)
+        run: |
+          mkdir -p deps
+          url="https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/${ORT_VERSION}/microsoft.ml.onnxruntime.${ORT_VERSION}.nupkg"
+          curl -fsSL --retry 3 -o "deps/microsoft.ml.onnxruntime.${ORT_VERSION}.nupkg" "$url"
+          PYTHONPATH=python python -m selab.data.unpack "deps/microsoft.ml.onnxruntime.${ORT_VERSION}.nupkg"
+
+      - name: Configure and build
+        # Portable build without AVX2, so the result runs on any x86-64 runner.
+        run: |
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DSELAB_AVX2=OFF \
+            -DPython_EXECUTABLE="$(which python)" \
+            -DONNXRUNTIME_ROOT="$PWD/deps/onnxruntime-linux-x64-${ORT_VERSION}"
+          cmake --build build
+
+      - name: C++ tests
+        env:
+          LD_LIBRARY_PATH: ${{ github.workspace }}/deps/onnxruntime-linux-x64-${{ env.ORT_VERSION }}/lib
+        run: ctest --test-dir build --output-on-failure
+
+      - name: Python tests, end-to-end check and generated tables
+        env:
+          PYTHONPATH: ${{ github.workspace }}/python
+          LD_LIBRARY_PATH: ${{ github.workspace }}/deps/onnxruntime-linux-x64-${{ env.ORT_VERSION }}/lib
+        run: python -m pytest -q
+
+      - name: Stream the committed clips through the C++ tool
+        env:
+          LD_LIBRARY_PATH: ${{ github.workspace }}/deps/onnxruntime-linux-x64-${{ env.ORT_VERSION }}/lib
+        run: |
+          for clip in tests/data/*_noisy.wav; do
+            build/selab_stream wiener "$clip" "/tmp/$(basename "$clip" .wav)_wiener.wav" --align
+            build/selab_stream neural "$clip" "/tmp/$(basename "$clip" .wav)_neural.wav" --align model=models/neural_mask_gru.onnx
+          done

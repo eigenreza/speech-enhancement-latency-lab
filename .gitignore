@@ -1,0 +1,46 @@
+# Private notes
+/_admin/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Build output
+/build/
+/out/
+.vs/
+*.user
+CMakeUserPresets.json
+
+# Python
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw and prepared data (created by data.ps1)
+/data/
+
+# Model checkpoints and downloaded pretrained models
+/checkpoints/
+/models/pretrained/
+*.pt
+*.pth
+*.ckpt
+
+# Local caches and run artifacts
+/.cache/
+/runs/
+/logs/
+
+# Third-party binaries fetched by data.ps1
+/deps/
+
+# Compiled extension modules and copied runtime libraries
+*.pyd
+*.so
+*.dll

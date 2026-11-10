@@ -1,0 +1,5 @@
+# Training and ONNX export of the small neural model, on top of requirements.txt.
+# CUDA build for NVIDIA GPUs (use https://download.pytorch.org/whl/cpu for CPU only):
+#   python -m pip install -r requirements-train.txt --index-url https://download.pytorch.org/whl/cu126 --extra-index-url https://pypi.org/simple
+-r requirements.txt
+torch==2.14.1

@@ -1,0 +1,15 @@
+{
+  "seed": 20,
+  "stft": {"window": 320, "hop": 160, "nfft": 512},
+  "model": {"hidden": 192, "layers": 2},
+  "train": {
+    "segment_seconds": 2.0,
+    "batch_size": 32,
+    "epochs": 30,
+    "learning_rate": 0.001,
+    "final_learning_rate": 0.00005,
+    "grad_clip": 1.0,
+    "compression": 0.3,
+    "complex_weight": 0.5
+  }
+}

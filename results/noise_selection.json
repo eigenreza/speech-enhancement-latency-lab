@@ -1,0 +1,23 @@
+{
+  "index": {
+    "DLIVING": 4.938,
+    "DWASHING": 5.14,
+    "NFIELD": 2.831,
+    "NPARK": 4.92,
+    "NRIVER": 2.946,
+    "OHALLWAY": 2.854,
+    "OOFFICE": 3.156,
+    "SPSQUARE": 3.366,
+    "TBUS": 5.068
+  },
+  "stationary": [
+    "NFIELD",
+    "OHALLWAY",
+    "NRIVER"
+  ],
+  "non_stationary": [
+    "DLIVING",
+    "TBUS",
+    "DWASHING"
+  ]
+}

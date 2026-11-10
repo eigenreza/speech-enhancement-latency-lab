@@ -1,0 +1,138 @@
+{
+  "cpu": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+  "threads": 1,
+  "build": "Release, AVX2 and FMA enabled for all C and C++ code",
+  "repeats": 5,
+  "frames_per_run": 20000,
+  "methods": {
+    "specsub": {
+      "sample_rate": 16000,
+      "hop": 160,
+      "latency_ms": 20.0,
+      "mean_us_per_frame": 14.213,
+      "p99_us_per_frame": 25.2,
+      "rtf": 0.001421,
+      "rtf_runs": [
+        0.00138,
+        0.00141,
+        0.001421,
+        0.001462,
+        0.001579
+      ],
+      "peak_memory_mb": 8.65,
+      "measurement": "per frame, C++, one pinned core",
+      "parameters": 0,
+      "model_file_mb": 0.0
+    },
+    "wiener": {
+      "sample_rate": 16000,
+      "hop": 160,
+      "latency_ms": 20.0,
+      "mean_us_per_frame": 18.234,
+      "p99_us_per_frame": 33.6,
+      "rtf": 0.001823,
+      "rtf_runs": [
+        0.001407,
+        0.001483,
+        0.001823,
+        0.001882,
+        0.002001
+      ],
+      "peak_memory_mb": 8.66,
+      "measurement": "per frame, C++, one pinned core",
+      "parameters": 0,
+      "model_file_mb": 0.0
+    },
+    "neural": {
+      "sample_rate": 16000,
+      "hop": 160,
+      "latency_ms": 20.0,
+      "mean_us_per_frame": 103.68,
+      "p99_us_per_frame": 205.0,
+      "rtf": 0.010368,
+      "rtf_runs": [
+        0.009817,
+        0.010056,
+        0.010368,
+        0.010374,
+        0.014202
+      ],
+      "peak_memory_mb": 33.99,
+      "measurement": "per frame, C++, one pinned core",
+      "parameters": 544323,
+      "model_file_mb": 2.18
+    },
+    "rnnoise": {
+      "sample_rate": 48000,
+      "hop": 480,
+      "latency_ms": 30.0,
+      "mean_us_per_frame": 851.731,
+      "p99_us_per_frame": 2668.3,
+      "rtf": 0.085173,
+      "rtf_runs": [
+        0.082298,
+        0.084446,
+        0.085173,
+        0.085265,
+        0.087814
+      ],
+      "peak_memory_mb": 21.35,
+      "measurement": "per frame, C++, one pinned core",
+      "parameters": 2888225,
+      "model_file_mb": null
+    },
+    "aec_linear": {
+      "sample_rate": 16000,
+      "hop": 128,
+      "latency_ms": 8.0,
+      "mean_us_per_frame": 211.355,
+      "p99_us_per_frame": 412.5,
+      "rtf": 0.026419,
+      "rtf_runs": [
+        0.025097,
+        0.025603,
+        0.026419,
+        0.026937,
+        0.027847
+      ],
+      "peak_memory_mb": 8.66,
+      "measurement": "per frame, C++, one pinned core",
+      "parameters": 0,
+      "model_file_mb": 0.0
+    },
+    "aec": {
+      "sample_rate": 16000,
+      "hop": 128,
+      "latency_ms": 16.0,
+      "mean_us_per_frame": 218.659,
+      "p99_us_per_frame": 421.8,
+      "rtf": 0.027332,
+      "rtf_runs": [
+        0.025982,
+        0.026799,
+        0.027332,
+        0.027449,
+        0.028273
+      ],
+      "peak_memory_mb": 8.65,
+      "measurement": "per frame, C++, one pinned core",
+      "parameters": 0,
+      "model_file_mb": 0.0
+    },
+    "dfn3": {
+      "sample_rate": 48000,
+      "hop": 480,
+      "latency_ms": 40.0,
+      "rtf": 0.02769534324461413,
+      "rtf_runs": [
+        0.026127,
+        0.027695,
+        0.029283
+      ],
+      "audio_seconds": 198.1,
+      "measurement": "offline over whole files, ONNX Runtime, one thread (lower bound on streaming cost)",
+      "parameters": 950385,
+      "model_file_mb": 8.59
+    }
+  }
+}

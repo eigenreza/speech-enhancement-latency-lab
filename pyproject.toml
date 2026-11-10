@@ -1,0 +1,11 @@
+[project]
+name = "selab"
+version = "1.0.0"
+description = "Real-time speech enhancement: classic DSP and small neural models compared in C++"
+authors = [{ name = "Reza Azad Gholami" }]
+license = { text = "MIT" }
+requires-python = ">=3.11,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::UserWarning:torch.*"]

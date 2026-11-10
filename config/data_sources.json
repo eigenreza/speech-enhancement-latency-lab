@@ -1,0 +1,191 @@
+{
+  "valentini": {
+    "dest": "data/raw/valentini",
+    "license": "CC BY 4.0",
+    "doi": "10.7488/ds/2117",
+    "files": [
+      {
+        "name": "clean_trainset_28spk_wav.zip",
+        "url": "https://datashare.ed.ac.uk/bitstreams/245452b6-6235-44b6-a6f9-e7eb19797769/download",
+        "md5": "",
+        "sha256": "dbb13b9ffe752c58764d75de272706a2b467744f33455cec6deb2b12ca01df66"
+      },
+      {
+        "name": "noisy_trainset_28spk_wav.zip",
+        "url": "https://datashare.ed.ac.uk/bitstreams/ecb5a102-bb00-46d3-8af5-40c79823b837/download",
+        "md5": "",
+        "sha256": "a656af041f5a8931b02077331281c2b82ebc35b38dc83ff92935015bcd7920b4"
+      },
+      {
+        "name": "clean_testset_wav.zip",
+        "url": "https://datashare.ed.ac.uk/bitstreams/dec213d3-bf57-4777-9663-c24bdce92d5e/download",
+        "md5": "",
+        "sha256": "b60bfc2b9df38466d8eb45057c087c6e5dee196c67a0ed7bca628ae2a8611c4e"
+      },
+      {
+        "name": "noisy_testset_wav.zip",
+        "url": "https://datashare.ed.ac.uk/bitstreams/13c1bfbf-14a6-41db-9b41-8f7310f01ad5/download",
+        "md5": "",
+        "sha256": "ba4a893f45b627f15209ba30ab584dd495b3680cd6f216dd08d143a257611993"
+      },
+      {
+        "name": "trainset_28spk_txt.zip",
+        "url": "https://datashare.ed.ac.uk/bitstreams/fb55b5de-c2db-4451-ac0a-134e98011ffa/download",
+        "md5": "",
+        "sha256": "5ec7d6ef99b78a7d039f1ecd6db7d0d5b660877b464de15e1d75de6425fbf3f8"
+      },
+      {
+        "name": "testset_txt.zip",
+        "url": "https://datashare.ed.ac.uk/bitstreams/09e12592-879e-4749-bf6d-e34cf0d1ddf6/download",
+        "md5": "",
+        "sha256": "b31edb40b39c8ddc99eda13ea038f51be3065a8b70272c8051ffc2c4294cf1d3"
+      },
+      {
+        "name": "logfiles.zip",
+        "url": "https://datashare.ed.ac.uk/bitstreams/11185dc8-9cf1-405b-b858-35bd6a04aedd/download",
+        "md5": "",
+        "sha256": "ab37c41f31bc2b6c204cc10c8e5bb8bde800307fdb49f277e366d986fefc9e39"
+      }
+    ]
+  },
+  "demand": {
+    "dest": "data/raw/demand",
+    "license": "CC BY-SA 3.0 (record description); CC BY 4.0 (record rights field)",
+    "doi": "10.5281/zenodo.1227121",
+    "files": [
+      {
+        "name": "DKITCHEN_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/DKITCHEN_16k.zip?download=1",
+        "md5": "7ffbf52d7f4699f96927846103dc8788",
+        "sha256": "9d68e46d2709847c59580770e2f8aa160607ebff7475788174aa1080332cc845"
+      },
+      {
+        "name": "DLIVING_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/DLIVING_16k.zip?download=1",
+        "md5": "46741384d9e434a0bd8b3ec1830b6052",
+        "sha256": "2b1726fe06e41551ce2397f2aaf3e4fb692c912d81914b04708df0bbb5252338"
+      },
+      {
+        "name": "DWASHING_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/DWASHING_16k.zip?download=1",
+        "md5": "7e5ee9437ce9409c5f9a779b6212a240",
+        "sha256": "f687c0806b0e9731b71a9c01c6134a21330efc5fa4aa7ee97cf4df276ad1dae1"
+      },
+      {
+        "name": "NFIELD_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/NFIELD_16k.zip?download=1",
+        "md5": "a740046c6f4e174e16f5d568aaec5024",
+        "sha256": "b7ef25d2af0d9ff0b8b1e359aba3f928f59b966b87009c2aed53df93e57856e3"
+      },
+      {
+        "name": "NPARK_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/NPARK_16k.zip?download=1",
+        "md5": "80f1385a34d7f1705758926b57f138ce",
+        "sha256": "80e12fa245eb7c035efc9add749620aa4efbf79ab4a8c0ead76d734cc7bc3f1b"
+      },
+      {
+        "name": "NRIVER_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/NRIVER_16k.zip?download=1",
+        "md5": "54264db61d3fe073fb81f2e40e0d19b5",
+        "sha256": "98e3a3f05a7234ea07619d965bafeea68a100bbce5c9269b7487393e3b559660"
+      },
+      {
+        "name": "OHALLWAY_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/OHALLWAY_16k.zip?download=1",
+        "md5": "fe918bbb0e63e73d09ba7f4843ef33f1",
+        "sha256": "4d5ef858a05954f03340048131f60a2004b7b28afc65f7bd2301636a7002d6cb"
+      },
+      {
+        "name": "OMEETING_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/OMEETING_16k.zip?download=1",
+        "md5": "62f7cfe7fe6d30b7d8a215fe37c2dfd2",
+        "sha256": "512016cad3a42511a0fb7e3c74d6924e6efde4921a6101361f1306bf90bf2e5a"
+      },
+      {
+        "name": "OOFFICE_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/OOFFICE_16k.zip?download=1",
+        "md5": "7b61cc2d182d5a654cb9c3101ddd4041",
+        "sha256": "7570c952f621990d0d71b8398107d9a78066254f883a5569abec9c233ffda358"
+      },
+      {
+        "name": "PCAFETER_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/PCAFETER_16k.zip?download=1",
+        "md5": "99927d148128254141a9417d051510bb",
+        "sha256": "89be7194b83cd583c4b12f4bf7c19e9cf0e612b95312e9f4aedc968cd811bcd5"
+      },
+      {
+        "name": "PRESTO_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/PRESTO_16k.zip?download=1",
+        "md5": "b98d2e6854eeebb397f29a8ad7457092",
+        "sha256": "cfd2e13998fac36aa5628070e08261deb7993dada302dc00a76aaf4e02ee4166"
+      },
+      {
+        "name": "PSTATION_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/PSTATION_16k.zip?download=1",
+        "md5": "d7448009f6c2aeb6ba570375df1750a3",
+        "sha256": "f19565b7b1d089bd89cb0d7178af77b052b59a15502229424fe36ddc9d379f1b"
+      },
+      {
+        "name": "SPSQUARE_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/SPSQUARE_16k.zip?download=1",
+        "md5": "205d0e7b8fe74504a2f8d252fc414b9e",
+        "sha256": "82e90754aff6720d3d0dfb5ad076b972750b5e79c797f945e242aaa1de259eec"
+      },
+      {
+        "name": "STRAFFIC_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/STRAFFIC_16k.zip?download=1",
+        "md5": "2efa87262f272bbf9ba578088e81939c",
+        "sha256": "2df9b444afb3b789df92d96cb6f58a50653cdbbbe7e7e74fcd9de2af6385fbea"
+      },
+      {
+        "name": "TBUS_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/TBUS_16k.zip?download=1",
+        "md5": "706b11b0d8504f9f3b3f3211e91b3863",
+        "sha256": "82e79983c91c69acbabf76d56b3fc75ab06e0f1c539eadaaf21d297987a97a5a"
+      },
+      {
+        "name": "TCAR_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/TCAR_16k.zip?download=1",
+        "md5": "4d930012796bd298932245a26189f973",
+        "sha256": "6b48e45f273ea8d401b5ec97d22c864169684b0ad231bef4a1758922aa5daedc"
+      },
+      {
+        "name": "TMETRO_16k.zip",
+        "url": "https://zenodo.org/records/1227121/files/TMETRO_16k.zip?download=1",
+        "md5": "95daf4df678e13b120e14211e6d89571",
+        "sha256": "62deb6b1fbc412139c6b1f021869988aa9fae81b2861c4b2a4f87baa5addb49a"
+      }
+    ]
+  },
+  "models": {
+    "dest": "models/pretrained",
+    "files": [
+      {
+        "name": "rnnoise_data-0a8755f8e2d834eff6a54714ecc7d75f9932e845df35f8b59bc52a7cfe6e8b37.tar.gz",
+        "url": "https://media.xiph.org/rnnoise/models/rnnoise_data-0a8755f8e2d834eff6a54714ecc7d75f9932e845df35f8b59bc52a7cfe6e8b37.tar.gz",
+        "md5": "",
+        "sha256": "0a8755f8e2d834eff6a54714ecc7d75f9932e845df35f8b59bc52a7cfe6e8b37",
+        "license": "BSD-3-Clause"
+      },
+      {
+        "name": "DeepFilterNet3_onnx.tar.gz",
+        "url": "https://github.com/Rikorose/DeepFilterNet/raw/main/models/DeepFilterNet3_onnx.tar.gz",
+        "md5": "",
+        "sha256": "c94d91f70911001c946e0fabb4aa9adc37045f45a03b56008cb0c8244cb63616",
+        "license": "MIT OR Apache-2.0"
+      }
+    ]
+  },
+  "deps": {
+    "dest": "deps",
+    "files": [
+      {
+        "name": "microsoft.ml.onnxruntime.1.31.1.nupkg",
+        "url": "https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.31.1/microsoft.ml.onnxruntime.1.31.1.nupkg",
+        "md5": "",
+        "sha256": "6871ccbc97f3d5bdb4095a1dcec33aa78d56f6ed8de5980ef5fa1d9f2e7c679a",
+        "license": "MIT"
+      }
+    ]
+  }
+}

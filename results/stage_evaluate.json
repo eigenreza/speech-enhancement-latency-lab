@@ -1,0 +1,18 @@
+{
+  "stage": "evaluate",
+  "inputs": {
+    "config/classic.json": "b9d0b44ac32c0d7db08c22b39daf23ec17fe50f5f1b5bd0aec5236c6b6fe0fb8",
+    "config/noise.json": "3dbd2d4c262ca480a23382cd8f465fb50d2819dafcb80ec59cd61bc1c6b3c298",
+    "config/splits.json": "3c29221dccce9e63efb406fa367a16cfaaa48bbc0baaadddfb56a211e4e706b1",
+    "models/neural_mask_gru.onnx": "17f8ee4b50554328a0e76b74001844067cfdc30ec2fac6d97e528e0b9e230ffd",
+    "data/prepared/stage_prepare.json": "100ec16d17fb3f2429902188c5b82c0b59c2b62987849fa8a265337cca731f68"
+  },
+  "outputs": {
+    "echo/echo_erle_curves.csv": "315b91b532cbdb78a3bc2e68469069c7434c8f669b3fcbbd77742d009d2eaaae",
+    "echo/echo_scenarios.csv": "761859c372e02f64696cb7f566a0196cd0ae38ed8a779f93fe2582e00ccdfa40",
+    "per_item/noise_sweep.csv.gz": "f350eeaddb5da84e2e613a682b2f97a82c2269ef293ee96131b3d3756b03463e",
+    "per_item/reverb_sweep.csv.gz": "a57ea418c393d5bc8876348a149f9d2cb68b7cc5cea4447e2d79d4e3eb969343",
+    "per_item/test.csv.gz": "16be7f7865bc513053767f494bfb23603434f2fe685603a5831d2dfbe74d4b65",
+    "per_item/test_48k.csv.gz": "20295dc2082d6ae83d08d438e21cc442dee56005fe4dd60a6b44f96a537252f2"
+  }
+}

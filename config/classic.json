@@ -1,0 +1,10 @@
+{
+  "specsub": {
+    "oversubtraction": 6.0,
+    "gain_floor": 0.2
+  },
+  "wiener": {
+    "dd_alpha": 0.95,
+    "gain_floor": 0.1
+  }
+}

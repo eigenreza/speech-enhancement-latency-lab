@@ -1,0 +1,2101 @@
+{
+ "sample_rate": 16000,
+ "methods": [
+  "noisy",
+  "specsub",
+  "wiener",
+  "neural",
+  "rnnoise",
+  "dfn3"
+ ],
+ "grid": [
+  {
+   "id": "p232_068",
+   "speaker": "p232",
+   "noise": "bus",
+   "snr_db": 2.5,
+   "files": {
+    "clean": "grid/p232_068_clean.ogg",
+    "noisy": "grid/p232_068_noisy.ogg",
+    "specsub": "grid/p232_068_specsub.ogg",
+    "wiener": "grid/p232_068_wiener.ogg",
+    "neural": "grid/p232_068_neural.ogg",
+    "rnnoise": "grid/p232_068_rnnoise.ogg",
+    "dfn3": "grid/p232_068_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 1.3415,
+     "stoi": 0.9541,
+     "estoi": 0.9052
+    },
+    "specsub": {
+     "si_sdr": 2.8326,
+     "stoi": 0.9472,
+     "estoi": 0.8931
+    },
+    "wiener": {
+     "si_sdr": 2.9958,
+     "stoi": 0.9489,
+     "estoi": 0.8949
+    },
+    "neural": {
+     "si_sdr": 12.7761,
+     "stoi": 0.9578,
+     "estoi": 0.9142
+    },
+    "rnnoise": {
+     "si_sdr": 8.9295,
+     "stoi": 0.9409,
+     "estoi": 0.8897
+    },
+    "dfn3": {
+     "si_sdr": 19.7217,
+     "stoi": 0.9656,
+     "estoi": 0.921
+    }
+   }
+  },
+  {
+   "id": "p257_025",
+   "speaker": "p257",
+   "noise": "bus",
+   "snr_db": 7.5,
+   "files": {
+    "clean": "grid/p257_025_clean.ogg",
+    "noisy": "grid/p257_025_noisy.ogg",
+    "specsub": "grid/p257_025_specsub.ogg",
+    "wiener": "grid/p257_025_wiener.ogg",
+    "neural": "grid/p257_025_neural.ogg",
+    "rnnoise": "grid/p257_025_rnnoise.ogg",
+    "dfn3": "grid/p257_025_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 6.0863,
+     "stoi": 0.9805,
+     "estoi": 0.9139
+    },
+    "specsub": {
+     "si_sdr": 13.2658,
+     "stoi": 0.9653,
+     "estoi": 0.9024
+    },
+    "wiener": {
+     "si_sdr": 13.1456,
+     "stoi": 0.9655,
+     "estoi": 0.8953
+    },
+    "neural": {
+     "si_sdr": 20.2097,
+     "stoi": 0.9843,
+     "estoi": 0.9335
+    },
+    "rnnoise": {
+     "si_sdr": 15.2206,
+     "stoi": 0.9476,
+     "estoi": 0.8881
+    },
+    "dfn3": {
+     "si_sdr": 21.1139,
+     "stoi": 0.9886,
+     "estoi": 0.9468
+    }
+   }
+  },
+  {
+   "id": "p232_002",
+   "speaker": "p232",
+   "noise": "bus",
+   "snr_db": 12.5,
+   "files": {
+    "clean": "grid/p232_002_clean.ogg",
+    "noisy": "grid/p232_002_noisy.ogg",
+    "specsub": "grid/p232_002_specsub.ogg",
+    "wiener": "grid/p232_002_wiener.ogg",
+    "neural": "grid/p232_002_neural.ogg",
+    "rnnoise": "grid/p232_002_rnnoise.ogg",
+    "dfn3": "grid/p232_002_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 11.3241,
+     "stoi": 0.9695,
+     "estoi": 0.9421
+    },
+    "specsub": {
+     "si_sdr": 11.654,
+     "stoi": 0.9627,
+     "estoi": 0.9406
+    },
+    "wiener": {
+     "si_sdr": 12.2632,
+     "stoi": 0.9616,
+     "estoi": 0.9431
+    },
+    "neural": {
+     "si_sdr": 20.9803,
+     "stoi": 0.9752,
+     "estoi": 0.9484
+    },
+    "rnnoise": {
+     "si_sdr": 12.9477,
+     "stoi": 0.9534,
+     "estoi": 0.9216
+    },
+    "dfn3": {
+     "si_sdr": 22.5466,
+     "stoi": 0.978,
+     "estoi": 0.9535
+    }
+   }
+  },
+  {
+   "id": "p257_144",
+   "speaker": "p257",
+   "noise": "bus",
+   "snr_db": 17.5,
+   "files": {
+    "clean": "grid/p257_144_clean.ogg",
+    "noisy": "grid/p257_144_noisy.ogg",
+    "specsub": "grid/p257_144_specsub.ogg",
+    "wiener": "grid/p257_144_wiener.ogg",
+    "neural": "grid/p257_144_neural.ogg",
+    "rnnoise": "grid/p257_144_rnnoise.ogg",
+    "dfn3": "grid/p257_144_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 17.0777,
+     "stoi": 0.9967,
+     "estoi": 0.9681
+    },
+    "specsub": {
+     "si_sdr": 15.5597,
+     "stoi": 0.9824,
+     "estoi": 0.9378
+    },
+    "wiener": {
+     "si_sdr": 16.5621,
+     "stoi": 0.9795,
+     "estoi": 0.9249
+    },
+    "neural": {
+     "si_sdr": 16.6853,
+     "stoi": 0.9946,
+     "estoi": 0.9649
+    },
+    "rnnoise": {
+     "si_sdr": 12.8819,
+     "stoi": 0.9667,
+     "estoi": 0.8579
+    },
+    "dfn3": {
+     "si_sdr": 19.0323,
+     "stoi": 0.9966,
+     "estoi": 0.9729
+    }
+   }
+  },
+  {
+   "id": "p232_010",
+   "speaker": "p232",
+   "noise": "cafe",
+   "snr_db": 2.5,
+   "files": {
+    "clean": "grid/p232_010_clean.ogg",
+    "noisy": "grid/p232_010_noisy.ogg",
+    "specsub": "grid/p232_010_specsub.ogg",
+    "wiener": "grid/p232_010_wiener.ogg",
+    "neural": "grid/p232_010_neural.ogg",
+    "rnnoise": "grid/p232_010_rnnoise.ogg",
+    "dfn3": "grid/p232_010_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 0.8821,
+     "stoi": 0.785,
+     "estoi": 0.4206
+    },
+    "specsub": {
+     "si_sdr": 3.2917,
+     "stoi": 0.7762,
+     "estoi": 0.4588
+    },
+    "wiener": {
+     "si_sdr": 3.5842,
+     "stoi": 0.7688,
+     "estoi": 0.4669
+    },
+    "neural": {
+     "si_sdr": 6.7595,
+     "stoi": 0.8326,
+     "estoi": 0.5563
+    },
+    "rnnoise": {
+     "si_sdr": 4.2101,
+     "stoi": 0.814,
+     "estoi": 0.5485
+    },
+    "dfn3": {
+     "si_sdr": 9.3539,
+     "stoi": 0.8783,
+     "estoi": 0.6672
+    }
+   }
+  },
+  {
+   "id": "p257_049",
+   "speaker": "p257",
+   "noise": "cafe",
+   "snr_db": 7.5,
+   "files": {
+    "clean": "grid/p257_049_clean.ogg",
+    "noisy": "grid/p257_049_noisy.ogg",
+    "specsub": "grid/p257_049_specsub.ogg",
+    "wiener": "grid/p257_049_wiener.ogg",
+    "neural": "grid/p257_049_neural.ogg",
+    "rnnoise": "grid/p257_049_rnnoise.ogg",
+    "dfn3": "grid/p257_049_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 6.8594,
+     "stoi": 0.9383,
+     "estoi": 0.7857
+    },
+    "specsub": {
+     "si_sdr": 11.1162,
+     "stoi": 0.9307,
+     "estoi": 0.801
+    },
+    "wiener": {
+     "si_sdr": 11.6619,
+     "stoi": 0.9244,
+     "estoi": 0.7952
+    },
+    "neural": {
+     "si_sdr": 15.9997,
+     "stoi": 0.9528,
+     "estoi": 0.8679
+    },
+    "rnnoise": {
+     "si_sdr": 12.6111,
+     "stoi": 0.9033,
+     "estoi": 0.835
+    },
+    "dfn3": {
+     "si_sdr": 16.9012,
+     "stoi": 0.9607,
+     "estoi": 0.8856
+    }
+   }
+  },
+  {
+   "id": "p232_007",
+   "speaker": "p232",
+   "noise": "cafe",
+   "snr_db": 12.5,
+   "files": {
+    "clean": "grid/p232_007_clean.ogg",
+    "noisy": "grid/p232_007_noisy.ogg",
+    "specsub": "grid/p232_007_specsub.ogg",
+    "wiener": "grid/p232_007_wiener.ogg",
+    "neural": "grid/p232_007_neural.ogg",
+    "rnnoise": "grid/p232_007_rnnoise.ogg",
+    "dfn3": "grid/p232_007_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 11.8093,
+     "stoi": 0.9367,
+     "estoi": 0.8282
+    },
+    "specsub": {
+     "si_sdr": 9.7295,
+     "stoi": 0.9167,
+     "estoi": 0.8156
+    },
+    "wiener": {
+     "si_sdr": 10.7841,
+     "stoi": 0.9085,
+     "estoi": 0.811
+    },
+    "neural": {
+     "si_sdr": 16.1322,
+     "stoi": 0.9495,
+     "estoi": 0.8852
+    },
+    "rnnoise": {
+     "si_sdr": 11.727,
+     "stoi": 0.9464,
+     "estoi": 0.8586
+    },
+    "dfn3": {
+     "si_sdr": 17.2396,
+     "stoi": 0.9622,
+     "estoi": 0.9127
+    }
+   }
+  },
+  {
+   "id": "p257_027",
+   "speaker": "p257",
+   "noise": "cafe",
+   "snr_db": 17.5,
+   "files": {
+    "clean": "grid/p257_027_clean.ogg",
+    "noisy": "grid/p257_027_noisy.ogg",
+    "specsub": "grid/p257_027_specsub.ogg",
+    "wiener": "grid/p257_027_wiener.ogg",
+    "neural": "grid/p257_027_neural.ogg",
+    "rnnoise": "grid/p257_027_rnnoise.ogg",
+    "dfn3": "grid/p257_027_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 16.6949,
+     "stoi": 0.9771,
+     "estoi": 0.9231
+    },
+    "specsub": {
+     "si_sdr": 16.5485,
+     "stoi": 0.9655,
+     "estoi": 0.9022
+    },
+    "wiener": {
+     "si_sdr": 16.9724,
+     "stoi": 0.96,
+     "estoi": 0.8899
+    },
+    "neural": {
+     "si_sdr": 20.3749,
+     "stoi": 0.9801,
+     "estoi": 0.9457
+    },
+    "rnnoise": {
+     "si_sdr": 14.6251,
+     "stoi": 0.9222,
+     "estoi": 0.8793
+    },
+    "dfn3": {
+     "si_sdr": 20.0203,
+     "stoi": 0.9492,
+     "estoi": 0.932
+    }
+   }
+  },
+  {
+   "id": "p232_036",
+   "speaker": "p232",
+   "noise": "living",
+   "snr_db": 2.5,
+   "files": {
+    "clean": "grid/p232_036_clean.ogg",
+    "noisy": "grid/p232_036_noisy.ogg",
+    "specsub": "grid/p232_036_specsub.ogg",
+    "wiener": "grid/p232_036_wiener.ogg",
+    "neural": "grid/p232_036_neural.ogg",
+    "rnnoise": "grid/p232_036_rnnoise.ogg",
+    "dfn3": "grid/p232_036_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 1.5805,
+     "stoi": 0.8187,
+     "estoi": 0.5796
+    },
+    "specsub": {
+     "si_sdr": 3.2828,
+     "stoi": 0.8135,
+     "estoi": 0.5978
+    },
+    "wiener": {
+     "si_sdr": 3.5307,
+     "stoi": 0.8114,
+     "estoi": 0.608
+    },
+    "neural": {
+     "si_sdr": 8.0834,
+     "stoi": 0.8658,
+     "estoi": 0.7352
+    },
+    "rnnoise": {
+     "si_sdr": 6.2019,
+     "stoi": 0.8247,
+     "estoi": 0.6712
+    },
+    "dfn3": {
+     "si_sdr": 12.519,
+     "stoi": 0.9111,
+     "estoi": 0.8234
+    }
+   }
+  },
+  {
+   "id": "p257_012",
+   "speaker": "p257",
+   "noise": "living",
+   "snr_db": 7.5,
+   "files": {
+    "clean": "grid/p257_012_clean.ogg",
+    "noisy": "grid/p257_012_noisy.ogg",
+    "specsub": "grid/p257_012_specsub.ogg",
+    "wiener": "grid/p257_012_wiener.ogg",
+    "neural": "grid/p257_012_neural.ogg",
+    "rnnoise": "grid/p257_012_rnnoise.ogg",
+    "dfn3": "grid/p257_012_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 6.7289,
+     "stoi": 0.9614,
+     "estoi": 0.8826
+    },
+    "specsub": {
+     "si_sdr": 10.65,
+     "stoi": 0.9535,
+     "estoi": 0.8777
+    },
+    "wiener": {
+     "si_sdr": 10.9745,
+     "stoi": 0.9528,
+     "estoi": 0.8723
+    },
+    "neural": {
+     "si_sdr": 17.3441,
+     "stoi": 0.9537,
+     "estoi": 0.8926
+    },
+    "rnnoise": {
+     "si_sdr": 14.7432,
+     "stoi": 0.9319,
+     "estoi": 0.8464
+    },
+    "dfn3": {
+     "si_sdr": 19.0821,
+     "stoi": 0.9461,
+     "estoi": 0.9209
+    }
+   }
+  },
+  {
+   "id": "p232_054",
+   "speaker": "p232",
+   "noise": "living",
+   "snr_db": 12.5,
+   "files": {
+    "clean": "grid/p232_054_clean.ogg",
+    "noisy": "grid/p232_054_noisy.ogg",
+    "specsub": "grid/p232_054_specsub.ogg",
+    "wiener": "grid/p232_054_wiener.ogg",
+    "neural": "grid/p232_054_neural.ogg",
+    "rnnoise": "grid/p232_054_rnnoise.ogg",
+    "dfn3": "grid/p232_054_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 11.7122,
+     "stoi": 0.9767,
+     "estoi": 0.9254
+    },
+    "specsub": {
+     "si_sdr": 11.5372,
+     "stoi": 0.9596,
+     "estoi": 0.9103
+    },
+    "wiener": {
+     "si_sdr": 12.9343,
+     "stoi": 0.9549,
+     "estoi": 0.9007
+    },
+    "neural": {
+     "si_sdr": 17.8862,
+     "stoi": 0.9791,
+     "estoi": 0.9442
+    },
+    "rnnoise": {
+     "si_sdr": 5.6816,
+     "stoi": 0.9038,
+     "estoi": 0.8495
+    },
+    "dfn3": {
+     "si_sdr": 21.2879,
+     "stoi": 0.9873,
+     "estoi": 0.9688
+    }
+   }
+  },
+  {
+   "id": "p257_051",
+   "speaker": "p257",
+   "noise": "living",
+   "snr_db": 17.5,
+   "files": {
+    "clean": "grid/p257_051_clean.ogg",
+    "noisy": "grid/p257_051_noisy.ogg",
+    "specsub": "grid/p257_051_specsub.ogg",
+    "wiener": "grid/p257_051_wiener.ogg",
+    "neural": "grid/p257_051_neural.ogg",
+    "rnnoise": "grid/p257_051_rnnoise.ogg",
+    "dfn3": "grid/p257_051_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 16.9074,
+     "stoi": 0.992,
+     "estoi": 0.9133
+    },
+    "specsub": {
+     "si_sdr": 16.1085,
+     "stoi": 0.9825,
+     "estoi": 0.8904
+    },
+    "wiener": {
+     "si_sdr": 16.5534,
+     "stoi": 0.9787,
+     "estoi": 0.8835
+    },
+    "neural": {
+     "si_sdr": 19.3097,
+     "stoi": 0.9924,
+     "estoi": 0.9452
+    },
+    "rnnoise": {
+     "si_sdr": 14.654,
+     "stoi": 0.9905,
+     "estoi": 0.9359
+    },
+    "dfn3": {
+     "si_sdr": 20.6229,
+     "stoi": 0.996,
+     "estoi": 0.9724
+    }
+   }
+  },
+  {
+   "id": "p232_121",
+   "speaker": "p232",
+   "noise": "office",
+   "snr_db": 2.5,
+   "files": {
+    "clean": "grid/p232_121_clean.ogg",
+    "noisy": "grid/p232_121_noisy.ogg",
+    "specsub": "grid/p232_121_specsub.ogg",
+    "wiener": "grid/p232_121_wiener.ogg",
+    "neural": "grid/p232_121_neural.ogg",
+    "rnnoise": "grid/p232_121_rnnoise.ogg",
+    "dfn3": "grid/p232_121_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 1.4816,
+     "stoi": 0.9612,
+     "estoi": 0.9142
+    },
+    "specsub": {
+     "si_sdr": 3.1073,
+     "stoi": 0.9454,
+     "estoi": 0.8953
+    },
+    "wiener": {
+     "si_sdr": 2.9982,
+     "stoi": 0.9363,
+     "estoi": 0.8881
+    },
+    "neural": {
+     "si_sdr": 10.5152,
+     "stoi": 0.967,
+     "estoi": 0.9203
+    },
+    "rnnoise": {
+     "si_sdr": 9.7495,
+     "stoi": 0.9626,
+     "estoi": 0.9128
+    },
+    "dfn3": {
+     "si_sdr": 20.9443,
+     "stoi": 0.977,
+     "estoi": 0.9335
+    }
+   }
+  },
+  {
+   "id": "p257_057",
+   "speaker": "p257",
+   "noise": "office",
+   "snr_db": 7.5,
+   "files": {
+    "clean": "grid/p257_057_clean.ogg",
+    "noisy": "grid/p257_057_noisy.ogg",
+    "specsub": "grid/p257_057_specsub.ogg",
+    "wiener": "grid/p257_057_wiener.ogg",
+    "neural": "grid/p257_057_neural.ogg",
+    "rnnoise": "grid/p257_057_rnnoise.ogg",
+    "dfn3": "grid/p257_057_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 6.4436,
+     "stoi": 0.9862,
+     "estoi": 0.9467
+    },
+    "specsub": {
+     "si_sdr": 16.8568,
+     "stoi": 0.9762,
+     "estoi": 0.931
+    },
+    "wiener": {
+     "si_sdr": 18.2998,
+     "stoi": 0.9704,
+     "estoi": 0.9289
+    },
+    "neural": {
+     "si_sdr": 18.4866,
+     "stoi": 0.9787,
+     "estoi": 0.9526
+    },
+    "rnnoise": {
+     "si_sdr": 16.0363,
+     "stoi": 0.9327,
+     "estoi": 0.858
+    },
+    "dfn3": {
+     "si_sdr": 21.3978,
+     "stoi": 0.9797,
+     "estoi": 0.9509
+    }
+   }
+  },
+  {
+   "id": "p232_058",
+   "speaker": "p232",
+   "noise": "office",
+   "snr_db": 12.5,
+   "files": {
+    "clean": "grid/p232_058_clean.ogg",
+    "noisy": "grid/p232_058_noisy.ogg",
+    "specsub": "grid/p232_058_specsub.ogg",
+    "wiener": "grid/p232_058_wiener.ogg",
+    "neural": "grid/p232_058_neural.ogg",
+    "rnnoise": "grid/p232_058_rnnoise.ogg",
+    "dfn3": "grid/p232_058_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 11.7328,
+     "stoi": 0.9715,
+     "estoi": 0.9447
+    },
+    "specsub": {
+     "si_sdr": 13.5677,
+     "stoi": 0.9537,
+     "estoi": 0.9144
+    },
+    "wiener": {
+     "si_sdr": 15.2735,
+     "stoi": 0.9484,
+     "estoi": 0.9099
+    },
+    "neural": {
+     "si_sdr": 21.7143,
+     "stoi": 0.9787,
+     "estoi": 0.9505
+    },
+    "rnnoise": {
+     "si_sdr": 14.2048,
+     "stoi": 0.9322,
+     "estoi": 0.9212
+    },
+    "dfn3": {
+     "si_sdr": 24.0738,
+     "stoi": 0.9799,
+     "estoi": 0.961
+    }
+   }
+  },
+  {
+   "id": "p257_014",
+   "speaker": "p257",
+   "noise": "office",
+   "snr_db": 17.5,
+   "files": {
+    "clean": "grid/p257_014_clean.ogg",
+    "noisy": "grid/p257_014_noisy.ogg",
+    "specsub": "grid/p257_014_specsub.ogg",
+    "wiener": "grid/p257_014_wiener.ogg",
+    "neural": "grid/p257_014_neural.ogg",
+    "rnnoise": "grid/p257_014_rnnoise.ogg",
+    "dfn3": "grid/p257_014_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 16.5316,
+     "stoi": 0.9944,
+     "estoi": 0.9721
+    },
+    "specsub": {
+     "si_sdr": 13.7469,
+     "stoi": 0.9799,
+     "estoi": 0.9436
+    },
+    "wiener": {
+     "si_sdr": 15.9598,
+     "stoi": 0.9786,
+     "estoi": 0.9418
+    },
+    "neural": {
+     "si_sdr": 21.7298,
+     "stoi": 0.9952,
+     "estoi": 0.9735
+    },
+    "rnnoise": {
+     "si_sdr": 15.9537,
+     "stoi": 0.9327,
+     "estoi": 0.894
+    },
+    "dfn3": {
+     "si_sdr": 22.8714,
+     "stoi": 0.9844,
+     "estoi": 0.9678
+    }
+   }
+  },
+  {
+   "id": "p232_104",
+   "speaker": "p232",
+   "noise": "psquare",
+   "snr_db": 2.5,
+   "files": {
+    "clean": "grid/p232_104_clean.ogg",
+    "noisy": "grid/p232_104_noisy.ogg",
+    "specsub": "grid/p232_104_specsub.ogg",
+    "wiener": "grid/p232_104_wiener.ogg",
+    "neural": "grid/p232_104_neural.ogg",
+    "rnnoise": "grid/p232_104_rnnoise.ogg",
+    "dfn3": "grid/p232_104_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 1.2674,
+     "stoi": 0.9256,
+     "estoi": 0.767
+    },
+    "specsub": {
+     "si_sdr": 5.8101,
+     "stoi": 0.9122,
+     "estoi": 0.775
+    },
+    "wiener": {
+     "si_sdr": 6.942,
+     "stoi": 0.9084,
+     "estoi": 0.7749
+    },
+    "neural": {
+     "si_sdr": 13.5758,
+     "stoi": 0.9424,
+     "estoi": 0.8438
+    },
+    "rnnoise": {
+     "si_sdr": 8.9859,
+     "stoi": 0.9365,
+     "estoi": 0.8348
+    },
+    "dfn3": {
+     "si_sdr": 16.5219,
+     "stoi": 0.9512,
+     "estoi": 0.8581
+    }
+   }
+  },
+  {
+   "id": "p257_020",
+   "speaker": "p257",
+   "noise": "psquare",
+   "snr_db": 7.5,
+   "files": {
+    "clean": "grid/p257_020_clean.ogg",
+    "noisy": "grid/p257_020_noisy.ogg",
+    "specsub": "grid/p257_020_specsub.ogg",
+    "wiener": "grid/p257_020_wiener.ogg",
+    "neural": "grid/p257_020_neural.ogg",
+    "rnnoise": "grid/p257_020_rnnoise.ogg",
+    "dfn3": "grid/p257_020_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 6.3833,
+     "stoi": 0.9446,
+     "estoi": 0.8513
+    },
+    "specsub": {
+     "si_sdr": 13.082,
+     "stoi": 0.9338,
+     "estoi": 0.8637
+    },
+    "wiener": {
+     "si_sdr": 14.786,
+     "stoi": 0.9308,
+     "estoi": 0.8683
+    },
+    "neural": {
+     "si_sdr": 18.5837,
+     "stoi": 0.9553,
+     "estoi": 0.9054
+    },
+    "rnnoise": {
+     "si_sdr": 14.0239,
+     "stoi": 0.9228,
+     "estoi": 0.8713
+    },
+    "dfn3": {
+     "si_sdr": 19.2199,
+     "stoi": 0.9626,
+     "estoi": 0.9178
+    }
+   }
+  },
+  {
+   "id": "p232_042",
+   "speaker": "p232",
+   "noise": "psquare",
+   "snr_db": 12.5,
+   "files": {
+    "clean": "grid/p232_042_clean.ogg",
+    "noisy": "grid/p232_042_noisy.ogg",
+    "specsub": "grid/p232_042_specsub.ogg",
+    "wiener": "grid/p232_042_wiener.ogg",
+    "neural": "grid/p232_042_neural.ogg",
+    "rnnoise": "grid/p232_042_rnnoise.ogg",
+    "dfn3": "grid/p232_042_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 11.237,
+     "stoi": 0.9975,
+     "estoi": 0.9679
+    },
+    "specsub": {
+     "si_sdr": 12.0683,
+     "stoi": 0.9926,
+     "estoi": 0.9516
+    },
+    "wiener": {
+     "si_sdr": 12.3299,
+     "stoi": 0.9944,
+     "estoi": 0.9624
+    },
+    "neural": {
+     "si_sdr": 22.3876,
+     "stoi": 0.9978,
+     "estoi": 0.978
+    },
+    "rnnoise": {
+     "si_sdr": 14.4288,
+     "stoi": 0.9939,
+     "estoi": 0.9542
+    },
+    "dfn3": {
+     "si_sdr": 24.4259,
+     "stoi": 0.9979,
+     "estoi": 0.9814
+    }
+   }
+  },
+  {
+   "id": "p257_039",
+   "speaker": "p257",
+   "noise": "psquare",
+   "snr_db": 17.5,
+   "files": {
+    "clean": "grid/p257_039_clean.ogg",
+    "noisy": "grid/p257_039_noisy.ogg",
+    "specsub": "grid/p257_039_specsub.ogg",
+    "wiener": "grid/p257_039_wiener.ogg",
+    "neural": "grid/p257_039_neural.ogg",
+    "rnnoise": "grid/p257_039_rnnoise.ogg",
+    "dfn3": "grid/p257_039_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 16.2993,
+     "stoi": 0.982,
+     "estoi": 0.9518
+    },
+    "specsub": {
+     "si_sdr": 17.0347,
+     "stoi": 0.9767,
+     "estoi": 0.9448
+    },
+    "wiener": {
+     "si_sdr": 16.9307,
+     "stoi": 0.9737,
+     "estoi": 0.9389
+    },
+    "neural": {
+     "si_sdr": 20.5676,
+     "stoi": 0.9846,
+     "estoi": 0.9607
+    },
+    "rnnoise": {
+     "si_sdr": 15.005,
+     "stoi": 0.8987,
+     "estoi": 0.8263
+    },
+    "dfn3": {
+     "si_sdr": 20.8855,
+     "stoi": 0.9841,
+     "estoi": 0.9647
+    }
+   }
+  }
+ ],
+ "hard_cases": [
+  {
+   "name": "babble",
+   "title": "Babble at low SNR",
+   "key": "p257_151",
+   "utterance": "p257_151",
+   "noise": "cafe",
+   "snr_db": 2.5,
+   "set": "test",
+   "files": {
+    "clean": "hard/babble_clean.ogg",
+    "noisy": "hard/babble_noisy.ogg",
+    "specsub": "hard/babble_specsub.ogg",
+    "wiener": "hard/babble_wiener.ogg",
+    "neural": "hard/babble_neural.ogg",
+    "rnnoise": "hard/babble_rnnoise.ogg",
+    "dfn3": "hard/babble_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 1.1405,
+     "stoi": 0.6721,
+     "estoi": 0.3737
+    },
+    "specsub": {
+     "si_sdr": 5.6081,
+     "stoi": 0.6549,
+     "estoi": 0.4105
+    },
+    "wiener": {
+     "si_sdr": 6.0346,
+     "stoi": 0.6505,
+     "estoi": 0.4286
+    },
+    "neural": {
+     "si_sdr": 3.4349,
+     "stoi": 0.6576,
+     "estoi": 0.4523
+    },
+    "rnnoise": {
+     "si_sdr": 8.5684,
+     "stoi": 0.7129,
+     "estoi": 0.5431
+    },
+    "dfn3": {
+     "si_sdr": 10.458,
+     "stoi": 0.8061,
+     "estoi": 0.623
+    }
+   }
+  },
+  {
+   "name": "high_snr",
+   "title": "A clean recording made worse",
+   "key": "p232_354",
+   "utterance": "p232_354",
+   "noise": "psquare",
+   "snr_db": 17.5,
+   "set": "test",
+   "files": {
+    "clean": "hard/high_snr_clean.ogg",
+    "noisy": "hard/high_snr_noisy.ogg",
+    "specsub": "hard/high_snr_specsub.ogg",
+    "wiener": "hard/high_snr_wiener.ogg",
+    "neural": "hard/high_snr_neural.ogg",
+    "rnnoise": "hard/high_snr_rnnoise.ogg",
+    "dfn3": "hard/high_snr_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": 15.4258,
+     "stoi": 0.8695,
+     "estoi": 0.7378
+    },
+    "specsub": {
+     "si_sdr": 17.0265,
+     "stoi": 0.8659,
+     "estoi": 0.7378
+    },
+    "wiener": {
+     "si_sdr": 16.9895,
+     "stoi": 0.8651,
+     "estoi": 0.7387
+    },
+    "neural": {
+     "si_sdr": 19.4549,
+     "stoi": 0.8805,
+     "estoi": 0.8081
+    },
+    "rnnoise": {
+     "si_sdr": -13.7171,
+     "stoi": 0.136,
+     "estoi": 0.1246
+    },
+    "dfn3": {
+     "si_sdr": 20.1698,
+     "stoi": 0.8842,
+     "estoi": 0.8123
+    }
+   }
+  },
+  {
+   "name": "reverb",
+   "title": "Strong reverberation",
+   "key": "p257_089_rt0.7",
+   "utterance": "p257_089",
+   "noise": "DLIVING",
+   "snr_db": 10.0,
+   "rt60_s": 0.7,
+   "set": "reverb_sweep",
+   "files": {
+    "clean": "hard/reverb_clean.ogg",
+    "noisy": "hard/reverb_noisy.ogg",
+    "specsub": "hard/reverb_specsub.ogg",
+    "wiener": "hard/reverb_wiener.ogg",
+    "neural": "hard/reverb_neural.ogg",
+    "rnnoise": "hard/reverb_rnnoise.ogg",
+    "dfn3": "hard/reverb_dfn3.ogg"
+   },
+   "scores": {
+    "noisy": {
+     "si_sdr": -7.1918,
+     "stoi": 0.6339,
+     "estoi": 0.3095
+    },
+    "specsub": {
+     "si_sdr": -6.7199,
+     "stoi": 0.6115,
+     "estoi": 0.3079
+    },
+    "wiener": {
+     "si_sdr": -6.6859,
+     "stoi": 0.6071,
+     "estoi": 0.2983
+    },
+    "neural": {
+     "si_sdr": -6.6756,
+     "stoi": 0.5949,
+     "estoi": 0.2544
+    },
+    "rnnoise": {
+     "si_sdr": -6.9284,
+     "stoi": 0.5654,
+     "estoi": 0.283
+    },
+    "dfn3": {
+     "si_sdr": -5.4464,
+     "stoi": 0.6905,
+     "estoi": 0.3974
+    }
+   }
+  }
+ ],
+ "echo": {
+  "scenario": 11,
+  "condition": "linear",
+  "duration_s": 24.0,
+  "segments_s": {
+   "far1": [
+    0.0,
+    8.0
+   ],
+   "double": [
+    8.0,
+    14.0
+   ],
+   "near": [
+    14.0,
+    18.0
+   ],
+   "far2": [
+    18.0,
+    24.0
+   ]
+  },
+  "frame_s": 0.1,
+  "files": {
+   "far": "echo/far_end.ogg",
+   "mic": "echo/microphone.ogg",
+   "linear": "echo/adaptive_filter.ogg",
+   "postfilter": "echo/adaptive_filter_postfilter.ogg",
+   "near": "echo/near_end_reference.ogg"
+  },
+  "erle_db": {
+   "linear": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    5.78,
+    4.24,
+    5.3,
+    2.15,
+    6.88,
+    null,
+    null,
+    null,
+    8.04,
+    10.29,
+    8.98,
+    4.67,
+    7.94,
+    8.95,
+    8.5,
+    10.14,
+    9.44,
+    10.51,
+    14.7,
+    16.4,
+    14.18,
+    9.27,
+    6.81,
+    14.4,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    12.65,
+    6.31,
+    16.63,
+    17.95,
+    15.83,
+    17.43,
+    14.92,
+    19.95,
+    18.99,
+    24.35,
+    25.28,
+    22.79,
+    22.1,
+    26.67,
+    27.18,
+    24.71,
+    27.4,
+    26.27,
+    22.13,
+    22.06,
+    19.08,
+    19.65,
+    21.1,
+    23.86,
+    24.35,
+    21.96,
+    17.59,
+    17.77,
+    21.65,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    27.45,
+    26.55,
+    24.04,
+    22.83,
+    24.6,
+    18.74,
+    26.7,
+    21.55,
+    26.6,
+    25.0,
+    17.01,
+    25.84,
+    25.01,
+    28.98,
+    27.69,
+    20.66,
+    25.43,
+    25.36,
+    24.09,
+    21.51,
+    17.79,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    6.92,
+    -2.86,
+    -5.37,
+    -8.5,
+    -8.94,
+    -17.66,
+    -10.49,
+    -14.61,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0.02,
+    -5.9,
+    -6.74,
+    -3.09,
+    -12.33,
+    -11.43,
+    -8.63,
+    -4.8,
+    -7.13,
+    -7.71,
+    -13.23,
+    -8.99,
+    -5.9,
+    -5.25,
+    -8.87,
+    -9.96,
+    -3.18,
+    -5.92,
+    -3.97,
+    -10.4,
+    -6.75,
+    -2.38,
+    -4.67,
+    -12.28,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    -1.03,
+    -3.37,
+    -4.71,
+    -11.08,
+    -4.73,
+    -3.8,
+    -0.87,
+    0.43,
+    -9.53,
+    0.98,
+    -1.74,
+    -6.29,
+    -5.74,
+    -3.0,
+    -1.74,
+    10.88,
+    0.31,
+    2.3,
+    2.6,
+    5.61,
+    7.29,
+    1.56,
+    1.02,
+    -6.35,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    17.7,
+    11.58,
+    7.13,
+    3.73,
+    5.15,
+    5.85,
+    3.94,
+    12.49,
+    15.88,
+    17.28,
+    17.44,
+    11.89,
+    8.56,
+    -2.05,
+    6.74,
+    15.67,
+    7.5,
+    13.89,
+    8.85,
+    18.1,
+    16.28,
+    20.61,
+    19.23,
+    16.27,
+    19.71,
+    21.74,
+    21.68,
+    18.9,
+    11.21
+   ],
+   "postfilter": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    13.75,
+    10.44,
+    14.45,
+    14.96,
+    19.13,
+    null,
+    null,
+    null,
+    26.9,
+    20.21,
+    14.1,
+    7.4,
+    16.77,
+    14.6,
+    21.63,
+    20.16,
+    18.61,
+    15.12,
+    21.89,
+    27.07,
+    19.02,
+    12.39,
+    8.94,
+    25.1,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    29.55,
+    11.46,
+    27.79,
+    29.3,
+    21.01,
+    22.01,
+    17.56,
+    23.18,
+    23.9,
+    29.99,
+    34.41,
+    29.57,
+    28.08,
+    32.78,
+    34.64,
+    31.91,
+    33.96,
+    35.7,
+    30.03,
+    30.62,
+    23.17,
+    22.24,
+    26.52,
+    28.57,
+    29.27,
+    26.95,
+    20.49,
+    20.15,
+    25.0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    35.21,
+    36.38,
+    33.32,
+    25.15,
+    33.01,
+    20.57,
+    33.77,
+    29.91,
+    34.61,
+    29.38,
+    18.52,
+    29.58,
+    27.04,
+    33.11,
+    25.98,
+    20.83,
+    25.13,
+    25.79,
+    24.83,
+    21.99,
+    18.08,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    7.05,
+    -2.79,
+    -5.3,
+    -8.45,
+    -8.89,
+    -17.62,
+    -10.44,
+    -14.57,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    0.14,
+    -5.84,
+    -6.67,
+    -3.04,
+    -12.29,
+    -11.4,
+    -8.6,
+    -4.76,
+    -7.09,
+    -7.66,
+    -13.19,
+    -8.95,
+    -5.85,
+    -5.2,
+    -8.83,
+    -9.92,
+    -3.11,
+    -5.87,
+    -3.92,
+    -10.35,
+    -6.7,
+    -2.31,
+    -4.62,
+    -12.23,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    11.02,
+    12.82,
+    18.93,
+    14.79,
+    19.16,
+    22.04,
+    24.9,
+    7.72,
+    -5.1,
+    7.35,
+    9.88,
+    19.69,
+    20.26,
+    22.97,
+    24.02,
+    34.93,
+    24.64,
+    28.18,
+    28.24,
+    30.78,
+    30.0,
+    15.62,
+    12.21,
+    6.29,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    27.14,
+    14.81,
+    11.47,
+    5.91,
+    7.86,
+    9.51,
+    6.28,
+    16.15,
+    21.13,
+    25.33,
+    23.17,
+    16.26,
+    14.18,
+    0.18,
+    8.73,
+    22.74,
+    11.31,
+    18.44,
+    14.63,
+    24.07,
+    21.08,
+    25.8,
+    22.22,
+    18.66,
+    23.3,
+    25.93,
+    25.45,
+    21.94,
+    12.47
+   ]
+  },
+  "double_talk_flag": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.96,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.56,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.92,
+   0.44,
+   0.0,
+   0.0,
+   0.0,
+   0.08,
+   1.0,
+   0.12,
+   0.68,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.96,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.36,
+   1.0,
+   0.76,
+   0.6,
+   0.92,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.92,
+   1.0,
+   0.8,
+   0.8,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.88,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.84,
+   0.68,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "scores": {
+   "erle_far1_db": "26.754",
+   "erle_double_db": "-6.482",
+   "erle_far2_db": "11.205",
+   "near_si_sdr_db": "-5.304",
+   "near_stoi": "0.6606",
+   "near_estoi": "0.5035"
+  },
+  "phases": {
+   "far1": {
+    "linear": {
+     "erle_mean_db": 16.9,
+     "share_louder": 0.0
+    },
+    "postfilter": {
+     "erle_mean_db": 24.0,
+     "share_louder": 0.0
+    },
+    "output_vs_mic_db": {
+     "linear": -13.5,
+     "postfilter": -19.5
+    }
+   },
+   "double": {
+    "linear": {
+     "erle_mean_db": 1.8,
+     "share_louder": 0.67
+    },
+    "postfilter": {
+     "erle_mean_db": 2.3,
+     "share_louder": 0.67
+    },
+    "output_vs_mic_db": {
+     "linear": 4.1,
+     "postfilter": 4.1
+    }
+   },
+   "near": {
+    "output_vs_mic_db": {
+     "linear": 0.3,
+     "postfilter": 0.3
+    }
+   },
+   "far2": {
+    "linear": {
+     "erle_mean_db": 6.5,
+     "share_louder": 0.28
+    },
+    "postfilter": {
+     "erle_mean_db": 17.7,
+     "share_louder": 0.02
+    },
+    "output_vs_mic_db": {
+     "linear": 0.6,
+     "postfilter": -11.2
+    }
+   },
+   "learn": {
+    "linear": {
+     "erle_mean_db": 6.7,
+     "share_louder": 0.0
+    },
+    "postfilter": {
+     "erle_mean_db": 15.7,
+     "share_louder": 0.0
+    },
+    "output_vs_mic_db": {
+     "linear": -5.6,
+     "postfilter": -11.5
+    }
+   },
+   "settled": {
+    "linear": {
+     "erle_mean_db": 19.3,
+     "share_louder": 0.0
+    },
+    "postfilter": {
+     "erle_mean_db": 25.9,
+     "share_louder": 0.0
+    },
+    "output_vs_mic_db": {
+     "linear": -18.6,
+     "postfilter": -25.0
+    }
+   },
+   "far2_early": {
+    "linear": {
+     "erle_mean_db": -1.7,
+     "share_louder": 0.65
+    },
+    "postfilter": {
+     "erle_mean_db": 18.9,
+     "share_louder": 0.05
+    },
+    "output_vs_mic_db": {
+     "linear": 2.7,
+     "postfilter": -10.3
+    }
+   },
+   "far2_late": {
+    "linear": {
+     "erle_mean_db": 11.4,
+     "share_louder": 0.06
+    },
+    "postfilter": {
+     "erle_mean_db": 17.0,
+     "share_louder": 0.0
+    },
+    "output_vs_mic_db": {
+     "linear": -8.0,
+     "postfilter": -12.8
+    }
+   }
+  },
+  "sentences": [
+   {
+    "who": "caller",
+    "start_s": 0.0,
+    "end_s": 3.13,
+    "text": "Thereafter, he set his mind on becoming a doctor.",
+    "utterance": "p232_118",
+    "note": ""
+   },
+   {
+    "who": "caller",
+    "start_s": 3.13,
+    "end_s": 6.61,
+    "text": "Mr Chisholm said the move was made on the advice of consultants.",
+    "utterance": "p232_117",
+    "note": ""
+   },
+   {
+    "who": "caller",
+    "start_s": 6.61,
+    "end_s": 9.45,
+    "text": "But it may take some time to confirm the findings.",
+    "utterance": "p232_036",
+    "note": ""
+   },
+   {
+    "who": "room",
+    "start_s": 8.0,
+    "end_s": 11.3,
+    "text": "This is the first big idea of the Scottish Parliament election.",
+    "utterance": "p257_121",
+    "note": ""
+   },
+   {
+    "who": "caller",
+    "start_s": 9.45,
+    "end_s": 11.02,
+    "text": "We were awful.",
+    "utterance": "p232_236",
+    "note": ""
+   },
+   {
+    "who": "caller",
+    "start_s": 11.02,
+    "end_s": 14.0,
+    "text": "But a final decision will not be taken until after the elections.",
+    "utterance": "p232_194",
+    "note": "cut off at 14 s"
+   },
+   {
+    "who": "room",
+    "start_s": 11.3,
+    "end_s": 13.99,
+    "text": "The whole of southern Africa is in the grip of Aids.",
+    "utterance": "p257_047",
+    "note": ""
+   },
+   {
+    "who": "room",
+    "start_s": 13.99,
+    "end_s": 15.66,
+    "text": "It's just awful.",
+    "utterance": "p257_197",
+    "note": ""
+   },
+   {
+    "who": "room",
+    "start_s": 15.66,
+    "end_s": 18.0,
+    "text": "However, the figures were disputed by the Scottish Prison Service.",
+    "utterance": "p257_175",
+    "note": "cut off at 18 s"
+   },
+   {
+    "who": "caller",
+    "start_s": 18.0,
+    "end_s": 20.56,
+    "text": "One MP said he feared the job losses were only the beginning.",
+    "utterance": "p232_261",
+    "note": ""
+   },
+   {
+    "who": "caller",
+    "start_s": 20.56,
+    "end_s": 24.0,
+    "text": "Two other men, including the taxi driver, were wounded in the attack.",
+    "utterance": "p232_037",
+    "note": ""
+   }
+  ],
+  "double_talk_story": {
+   "detected_after_ms": 264,
+   "far_speech_level_db": -24.1,
+   "episodes": [
+    {
+     "start_s": 8.41,
+     "end_s": 8.61,
+     "learning_ms": 72,
+     "far_level_db": -18.3,
+     "removed_s": [
+      8.38,
+      8.64
+     ],
+     "measured_from_s": 8.8,
+     "erle_after_db": -3.2,
+     "erle_after_without_db": -3.0
+    },
+    {
+     "start_s": 9.48,
+     "end_s": 9.71,
+     "learning_ms": 24,
+     "far_level_db": -45.7,
+     "removed_s": [
+      9.45,
+      9.74
+     ],
+     "measured_from_s": 9.9,
+     "erle_after_db": -7.2,
+     "erle_after_without_db": 19.7
+    }
+   ]
+  }
+ }
+}

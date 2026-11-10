@@ -1,0 +1,54 @@
+{
+  "scenarios": 20,
+  "sample_rate": 16000,
+  "segments_s": {
+    "far1": [
+      0.0,
+      8.0
+    ],
+    "double": [
+      8.0,
+      14.0
+    ],
+    "near": [
+      14.0,
+      18.0
+    ],
+    "far2": [
+      18.0,
+      24.0
+    ]
+  },
+  "far_end_speaker": "p232",
+  "near_end_speaker": "p257",
+  "room": "pyroomacoustics shoebox, 4-7 m x 3-5 m x 2.5-3.2 m, RT60 0.2-0.5 s",
+  "loudspeaker_to_mic_m": [
+    0.2,
+    0.5
+  ],
+  "talker_to_mic_m": [
+    0.6,
+    1.5
+  ],
+  "nonlinear_loudspeaker": "tanh(3x)/3 on far-end audio at -20 dBFS RMS",
+  "near_to_echo_ratio_db": [
+    -5,
+    5
+  ],
+  "noise_below_echo_db": 45,
+  "variants": {
+    "mic": null,
+    "linear_no_dtd": {
+      "post_filter": false,
+      "double_talk_detector": false
+    },
+    "linear": {
+      "post_filter": false,
+      "double_talk_detector": true
+    },
+    "linear_postfilter": {
+      "post_filter": true,
+      "double_talk_detector": true
+    }
+  }
+}
